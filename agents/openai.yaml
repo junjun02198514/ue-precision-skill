@@ -1,0 +1,6 @@
+interface:
+  display_name: "UE Precision Workflow"
+  short_description: "通用且可验证的 Unreal Engine 编辑器工作流"
+  default_prompt: "Use $ue-precision-skill to implement this Unreal Engine task with the smallest safe, evidence-based workflow."
+policy:
+  allow_implicit_invocation: true
